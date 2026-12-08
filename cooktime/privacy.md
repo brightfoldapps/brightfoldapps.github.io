@@ -71,4 +71,4 @@ Store privacy details before it happens.
 
 ## Contact
 
-Brightfold — [brightfold.support@gmail.com](mailto:brightfold.support@gmail.com)
+Brightfold — [brightfoldapps.support@gmail.com](mailto:brightfoldapps.support@gmail.com)
