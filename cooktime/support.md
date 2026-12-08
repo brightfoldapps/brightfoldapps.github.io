@@ -6,7 +6,7 @@ permalink: /cooktime/support/
 # CookTime support
 
 Need help with CookTime, found a bug, or have an idea? Email
-**[CONTACT EMAIL — to be added before launch]** and we'll get back to you. You can also
+[brightfold.support@gmail.com](mailto:brightfold.support@gmail.com) and we'll get back to you. You can also
 use **Send Feedback** in the app's side menu, which opens a pre-filled email.
 
 Telling us your iPhone model and iOS version helps when something isn't working.

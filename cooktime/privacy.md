@@ -71,4 +71,4 @@ Store privacy details before it happens.
 
 ## Contact
 
-Brightfold — **[CONTACT EMAIL — to be added before launch]**
+Brightfold — [brightfold.support@gmail.com](mailto:brightfold.support@gmail.com)
